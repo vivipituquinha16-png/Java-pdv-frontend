@@ -1,9 +1,10 @@
-package org.br.com.view;
+package com.br.pdvfrontend;
 
 import javax.swing.*;
 import com.formdev.flatlaf.FlatLightLaf;
+import com.br.pdvfrontend.view.PessoaList;
 
-public class MainApp {
+public class Main {
     public static void main(String[] args) {
         try {
             UIManager.setLookAndFeel(new FlatLightLaf());

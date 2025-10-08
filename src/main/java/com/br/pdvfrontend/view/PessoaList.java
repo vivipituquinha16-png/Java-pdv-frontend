@@ -1,4 +1,4 @@
-package org.br.com.view;
+package com.br.pdvfrontend.view;
 
 import com.br.pdvfrontend.model.Pessoa;
 import com.br.pdvfrontend.service.PessoaService;

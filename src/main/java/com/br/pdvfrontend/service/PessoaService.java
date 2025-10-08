@@ -1,4 +1,4 @@
-package org.br.com.service;
+package com.br.pdvfrontend.service;
 
 import com.br.pdvfrontend.model.Pessoa;
 import org.springframework.web.client.RestTemplate;
